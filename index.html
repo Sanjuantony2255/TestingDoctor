@@ -1,0 +1,1527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testing Doctor By Sanju - Manual Testing Mastery</title>
+  <meta name="description" content="A comprehensive, interactive, and animated manual testing documentation website. Learn testing fundamentals, SDLC, STLC, SQL, API, Agile, and real-world scenarios.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Reading Progress Bar -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progress-bar"></div>
+  </div>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <span class="sidebar-title-text">Testing Doctor By Sanju</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <!-- Module 1: Fundamentals -->
+        <div class="nav-section-title">1. Fundamentals</div>
+        <div class="nav-item active" data-target="basics">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          Basics of Testing
+        </div>
+        <div class="nav-item" data-target="types">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M9 17v-5M12 17V9M15 17v-3"/></svg>
+          Types of Testing
+        </div>
+        <div class="nav-item" data-target="levels">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.886H3.894l5.016 3.644-1.912 5.886L12 14.772l5.016 3.644-1.912-5.886 5.016-3.644h-6.194L12 3z"/></svg>
+          Testing Levels
+        </div>
+
+        <!-- Module 2: Methodologies -->
+        <div class="nav-section-title">2. Methodologies</div>
+        <div class="nav-item" data-target="sdlc-models">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          SDLC Models
+        </div>
+        <div class="nav-item" data-target="stlc-phases">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M3 20v-8a2 2 0 0 1 2-2h4M13 20v-4a2 2 0 0 1 2-2h4M9 20v-6a2 2 0 0 1 2-2h2"/></svg>
+          STLC Phases
+        </div>
+        <div class="nav-item" data-target="defect-lifecycle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm1 14h-2v-2h2v2zm0-4h-2V7h2v5z"/></svg>
+          Defect Life Cycle
+        </div>
+
+        <!-- Module 3: Test Design -->
+        <div class="nav-section-title">3. Test Case Design</div>
+        <div class="nav-item" data-target="severity-priority">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          Severity vs Priority
+        </div>
+        <div class="nav-item" data-target="test-case-writing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+          Test Case Writing
+        </div>
+        <div class="nav-item" data-target="scenario-vs-case">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 14v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Scenario vs Test Case
+        </div>
+        <div class="nav-item" data-target="bug-report">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/></svg>
+          Bug Report Format
+        </div>
+        <div class="nav-item" data-target="blackbox-techniques">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/></svg>
+          Black Box Techniques
+        </div>
+        <div class="nav-item" data-target="testing-approaches">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zm20 0h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          Testing Approaches
+        </div>
+
+        <!-- Module 4: Agile Framework -->
+        <div class="nav-section-title">4. Agile Testing</div>
+        <div class="nav-item" data-target="agile-basics">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+          Agile Basics
+        </div>
+        <div class="nav-item" data-target="agile-terms">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M3 20v-8a2 2 0 0 1 2-2h4M13 20v-4a2 2 0 0 1 2-2h4M9 20v-6a2 2 0 0 1 2-2h2"/></svg>
+          Agile Terms
+        </div>
+
+        <!-- Module 5: Technical QA -->
+        <div class="nav-section-title">5. Technical QA</div>
+        <div class="nav-item" data-target="api-testing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          API Testing Basics
+        </div>
+        <div class="nav-item" data-target="db-testing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+          Database Testing
+        </div>
+        <div class="nav-item" data-target="browser-testing">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+          Browser Compatibility
+        </div>
+
+        <!-- Module 6: QA Documents -->
+        <div class="nav-section-title">6. QA Documentation</div>
+        <div class="nav-item" data-target="qa-documents">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+          Important Documents
+        </div>
+        <div class="nav-item" data-target="rtm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/></svg>
+          RTM (Traceability)
+        </div>
+        <div class="nav-item" data-target="entry-exit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M13.8 12H3"/></svg>
+          Entry & Exit Criteria
+        </div>
+        <div class="nav-item" data-target="testing-metrics">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+          Important Metrics
+        </div>
+
+        <!-- Module 7: Career & Real-time -->
+        <div class="nav-section-title">7. Practical QA</div>
+        <div class="nav-item" data-target="testing-tools">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          Common Testing Tools
+        </div>
+        <div class="nav-item" data-target="realtime-scenarios">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg>
+          Real-Time Scenarios
+        </div>
+        <div class="nav-item" data-target="interview-prep">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Interview Preparation
+        </div>
+        <div class="nav-item" data-target="tester-skills">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Tester Core Skills
+        </div>
+        <div class="nav-item" data-target="career-path">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3zM6 21a3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3v12a3 3 0 0 0 3 3z"/></svg>
+          Career Growth Path
+        </div>
+        <div class="nav-item" data-target="learning-order">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 4.5A2.5 2.5 0 0 1 6.5 2H20M4 6h16M4 10h16M4 14h16M4 18h16"/></svg>
+          Learning Pathway
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Content Layout -->
+    <div class="main-wrapper">
+      <!-- Sticky Header -->
+      <header class="top-header">
+        <button class="mobile-menu-btn" id="menu-btn" aria-label="Toggle Navigation Sidebar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" id="search-input" placeholder="Search QA topics...">
+        </div>
+
+        <div class="header-actions">
+          <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme Mode">
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Reading Pane -->
+      <main class="content-container">
+        
+        <!-- MODULE 1: FUNDAMENTALS -->
+        <!-- 1. Basics of Software Testing -->
+        <article class="doc-section reveal" id="basics">
+          <span class="section-tag">Fundamentals</span>
+          <h1>Basics of Software Testing</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7h-9M14 17H5M20 12H9"/></svg>
+                🔬 Technical QA Definition
+              </button>
+              <button class="analogy-tab-btn" data-tab="simple">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 4.5A2.5 2.5 0 0 1 6.5 2H20"/></svg>
+                🎒 8th-Grade Analogy (Simple!)
+              </button>
+            </div>
+            
+            <div class="analogy-content active" data-content="tech">
+              <span class="analogy-badge tech">What is Testing?</span>
+              <p>Software testing is the systematic process of evaluating a software application or component to verify that it satisfies specified requirements and is free of defects.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <span class="analogy-badge simple">Bicycle Brake Test</span>
+              <p>Imagine you have a new bicycle. Before you ride it down a steep hill, you squeeze the handbrakes (Input) to see if the wheels stop spinning (Expected Result). If the wheels keep turning, you've found a **bug**! Testing is just checking your gear before the race.</p>
+            </div>
+          </div>
+
+          <h3>Why Testing is Important</h3>
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                Ensures Quality
+              </h4>
+              <p class="card-desc">Validates that everything runs smoothly. Analogy: Tapping a jar of honey to make sure it doesn't leak before packing it.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                Saves Money
+              </h4>
+              <p class="card-desc">It is cheap to fix a broken line of code now, but super expensive if a rocket crashes because of it later!</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0zM12 9v4M12 17h.01"/></svg>
+                Keeps Users Happy
+              </h4>
+              <p class="card-desc">Nobody wants their favorite social app to crash when they are uploading a photo.</p>
+            </div>
+          </div>
+
+          <h3>SDLC (Software Development Life Cycle)</h3>
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>SDLC is a structured framework detailing the phases involved in software creation: Requirements, Design, Coding, Testing, Deployment, and Maintenance.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>Building a Lego Castle:</strong><br>
+              1. <strong>Requirements:</strong> Deciding how many towers the castle should have.<br>
+              2. <strong>Design:</strong> Drawing a sketch of the castle on paper.<br>
+              3. <strong>Coding:</strong> Putting the Lego bricks together.<br>
+              4. <strong>Testing:</strong> Pressing on the walls to make sure they do not collapse.<br>
+              5. <strong>Deployment:</strong> Placing the castle on your bookshelf to show your family.</p>
+            </div>
+          </div>
+
+          <h3>STLC (Software Testing Life Cycle)</h3>
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>STLC is the sequence of specific testing activities conducted during SDLC to ensure quality targets are hit.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>A Detective Prep List:</strong> Instead of building, this is the checklist to inspect a scene. First, you read the case files (Requirement Analysis), plan where to look (Test Planning), write down clues to check (Test Case Design), prepare your tools (Environment Setup), investigate clues (Execution), and close the case (Closure).</p>
+            </div>
+          </div>
+
+          <h3>QA vs QC</h3>
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p><strong>QA (Quality Assurance)</strong> focuses on preventing defects by improving development processes. <strong>QC (Quality Control)</strong> focuses on identifying defects in the final software product.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>Baking Chocolate Cookies:</strong><br>
+              - <strong>QA (Prevention):</strong> Checking if the oven is clean, verifying the recipe measurements are correct, and making sure the flour isn't expired *before* you bake.<br>
+              - <strong>QC (Detection):</strong> Tasting a cookie *after* it comes out of the oven to make sure it isn't burnt or salty.</p>
+            </div>
+          </div>
+
+          <h3>Verification vs Validation</h3>
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p><strong>Verification</strong> is static testing to ensure guidelines are followed (building right). <strong>Validation</strong> is dynamic execution testing to check if the product matches expectations (building the right thing).</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>Paper Airplane:</strong><br>
+              - <strong>Verification (The Blueprint):</strong> Inspecting the folded paper airplane on the table. Does it have two wings? Are the folds straight? (Static review - no throwing).<br>
+              - <strong>Validation (The Flight):</strong> Throwing the plane into the air. Does it actually fly and glide smoothly? (Dynamic testing - active movement).</p>
+            </div>
+          </div>
+
+          <h3>Build vs Release</h3>
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>A <strong>Build</strong> is a candidate package of software handed internally to QA. A <strong>Release</strong> is a fully validated package shipped out to customers.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>School Essay Draft:</strong><br>
+              - <strong>Build:</strong> The rough draft of your essay that you print out and hand to your teacher. It has typos and scribbles, but it's readable.<br>
+              - <strong>Release:</strong> The final polished project that you print in color, bind, and submit for the final grading award.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Types of Testing -->
+        <article class="doc-section reveal" id="types">
+          <span class="section-tag">Fundamentals</span>
+          <h1>Types of Testing</h1>
+          
+          <h3>Functional Testing</h3>
+          <p>Validates what the system does. Does the machine perform the actions it promised?</p>
+
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Smoke Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Does it start? You turn on a new gaming console. If it lights up and doesn't explode (no smoke!), the build passes.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Sanity Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Checking the fix. The console's power button was broken. After the fix, you press *just* the power button 10 times to check if it's resolved.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Regression Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> checking old things. You attach a bell to your bicycle. You test the bell, but then you also test the brakes to make sure the bell didn't make them loose!</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Retesting</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Testing the bug again. The mechanic tells you your flat tire is fixed. You kick the tire to confirm it holds air.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Integration Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Teamwork. Testing if the engine block fits onto the wheel axles of a Lego car.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">System Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> The whole package. Testing the completed Lego car on a ramp: steering, wheels, and cabin together.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">End-to-End (E2E)</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Full journey. Simulating buying a video game from searching, entering credit cards, delivery, to loading the game.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">UAT (Acceptance)</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Client test. Handing the repaired game console to your friend to let them test it before they pay you.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Exploratory Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Sandbox mode. Playing a game without any manuals, just pushing buttons to see what breaks.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Ad-hoc Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Random checks. Pressing random keys on the keyboard just to see what happens.</p>
+            </div>
+          </div>
+
+          <h3>Non-Functional Testing</h3>
+          <p>Validates how well the system performs. Speed, styling, security, and accessibility.</p>
+          
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Performance Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Speed check. How fast does the webpage load on slow school Wi-Fi?</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Load Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> The rush hour. How does the site behave when 1,000 students log in at the exact same second to check grades?</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Stress Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> The breaking point. Pushing 100,000 users onto a server built for 5,000 to see when it crashes.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Security Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Lock inspector. Checking if the locker doors can be pried open with a ruler.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Usability Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Intuitive check. Can your 70-year-old grandma order pizza using this app without getting confused?</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Compatibility Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Cross-device. Does the website look good on a giant monitor AND a small iPhone screen?</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Accessibility Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Inclusivity. Can a blind student use a screen reader to navigate the course pages?</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Testing Levels -->
+        <article class="doc-section reveal" id="levels">
+          <span class="section-tag">Fundamentals</span>
+          <h1>Testing Levels</h1>
+          <p>Testing is layered like levels in a video game, starting from tiny parts and expanding to the whole game.</p>
+          
+          <div class="flow-container">
+            <div class="flow-step">
+              <div class="flow-step-num">Level 1</div>
+              <div class="flow-step-title">Unit Testing</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Testing a single Lego brick to make sure its studs fit. (Done by developers on single lines of code).</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Level 2</div>
+              <div class="flow-step-title">Integration Testing</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Connecting two Lego bricks together and checking if they snap tight.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Level 3</div>
+              <div class="flow-step-title">System Testing</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Inspecting the complete built Lego castle structure as a whole.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Level 4</div>
+              <div class="flow-step-title">Acceptance Testing</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Letting your friend play with the castle to see if they approve of the build.</p>
+            </div>
+          </div>
+
+          <!-- MINI QUIZ 1 -->
+          <div class="quiz-container">
+            <span class="quiz-badge">Mini Quiz 1</span>
+            <div class="quiz-question">You fixed a spelling mistake on a webpage, and you test the page's checkout button to ensure it still works. What type of testing is this?</div>
+            <div class="quiz-options">
+              <div class="quiz-option" data-correct="false">
+                <span>A) Smoke Testing</span>
+                <span class="quiz-option-status"></span>
+              </div>
+              <div class="quiz-option" data-correct="true">
+                <span>B) Regression Testing</span>
+                <span class="quiz-option-status"></span>
+              </div>
+              <div class="quiz-option" data-correct="false">
+                <span>C) Unit Testing</span>
+                <span class="quiz-option-status"></span>
+              </div>
+            </div>
+            <div class="quiz-action-bar">
+              <button class="quiz-btn">Check Answer</button>
+              <div class="quiz-feedback"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 2: METHODOLOGIES -->
+        <!-- 4. SDLC Models -->
+        <article class="doc-section reveal" id="sdlc-models">
+          <span class="section-tag">Methodologies</span>
+          <h1>SDLC Models</h1>
+          <p>These models define how teams schedule tasks, design features, and run testing timelines.</p>
+
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Waterfall Model</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Like falling down a waterfall. You cannot climb back up. Planning ➔ Coding ➔ Testing. Testing only happens at the very end. Risky!</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">V-Model</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Double path. For every development step on the left, you plan a matching verification step on the right. Testing runs parallel to coding plans.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Spiral Model</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Round and round. You build prototype models, analyze risks, refine, and repeat in concentric loops. Great for massive projects.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Agile Model</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Small chunks. Building a game by releasing one small level every two weeks, getting user feedback, and tweaking in iterations.</p>
+            </div>
+          </div>
+
+          <h3>Scrum Basics</h3>
+          <p>Scrum is a subset of Agile. The team works in short, time-boxed windows called <strong>Sprints</strong> (usually 2 weeks). At the end of every sprint, a working piece of software is reviewed and demoed.</p>
+        </article>
+
+        <!-- 5. STLC Phases -->
+        <article class="doc-section reveal" id="stlc-phases">
+          <span class="section-tag">Methodologies</span>
+          <h1>STLC Phases</h1>
+          <p>The structured process QA teams follow to prepare, write, run, and wrap up their testing work.</p>
+          
+          <div class="flow-container">
+            <div class="flow-step">
+              <div class="flow-step-num">Phase 1</div>
+              <div class="flow-step-title">Requirement Analysis</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Reading the rules of a game to see how characters are supposed to score points.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Phase 2</div>
+              <div class="flow-step-title">Test Planning</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Deciding how many testers we need and what devices (phones/computers) we will test on.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Phase 3</div>
+              <div class="flow-step-title">Test Case Design</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Writing the step-by-step instructions (e.g. "Click A, press B, verify character jumps").</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Phase 4</div>
+              <div class="flow-step-title">Environment Setup</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Plugging in the computers, downloading the game test files, and setting up accounts.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Phase 5</div>
+              <div class="flow-step-title">Test Execution</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Playing the game, checking off the steps, and logging errors when something crashes.</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-step-num">Phase 6</div>
+              <div class="flow-step-title">Test Closure</div>
+              <p class="flow-step-desc">👦 <strong>Simple:</strong> Writing a report: "We ran 50 tests, found 3 bugs, and now the game is ready to play!"</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Defect / Bug Life Cycle -->
+        <article class="doc-section reveal" id="defect-lifecycle">
+          <span class="section-tag">Methodologies</span>
+          <h1>Defect / Bug Life Cycle</h1>
+          <p>The Bug Life Cycle is the journey a bug takes from discovery to being resolved. Click on any status below to trace the path.</p>
+
+          <!-- Interactive State Machine Simulator -->
+          <div class="lifecycle-visualizer">
+            <div class="lifecycle-graph">
+              <button class="state-node warning active" data-state="new">New</button>
+              <button class="state-node info" data-state="assigned">Assigned</button>
+              <button class="state-node primary" data-state="open">Open</button>
+              <button class="state-node success" data-state="fixed">Fixed</button>
+              <button class="state-node purple" data-state="retest">Retest</button>
+              <button class="state-node success" data-state="verified">Verified</button>
+              <button class="state-node success" data-state="closed">Closed</button>
+              <button class="state-node danger" data-state="reopened">Reopened</button>
+              <button class="state-node danger" data-state="rejected">Rejected</button>
+              <button class="state-node warning" data-state="deferred">Deferred</button>
+            </div>
+            
+            <div class="lifecycle-details">
+              <h4>Current State: <span id="state-details-title" style="color: var(--accent-color);">NEW</span></h4>
+              <p style="margin-top: 0.5rem; font-size: 0.9rem;"><strong>Owner:</strong> <span id="state-details-owner">Tester</span></p>
+              <p id="state-details-desc" style="margin-top: 0.5rem; font-size: 0.95rem; color: var(--text-secondary);"></p>
+              
+              <div style="margin-top: 1.25rem;">
+                <strong style="font-size: 0.9rem;">Valid Next Steps:</strong>
+                <div class="transitions" id="state-transitions">
+                  <!-- Dynamic JS content -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3>Defect Flow Simulation (Call-Flow Simulator)</h3>
+          <p>Click <strong>Start Flow</strong> to trace a bug's physical path between characters (Tester ➔ Jira ➔ Developer) with simulated message logs.</p>
+          
+          <div class="defect-sim-container">
+            <div class="defect-sim-visual">
+              <div class="defect-sim-nodes">
+                <div class="defect-sim-node" id="sim-node-tester">
+                  <div class="defect-sim-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                      <line x1="12" y1="18" x2="12.01" y2="18"/>
+                    </svg>
+                  </div>
+                  <span>Tester (QA)</span>
+                </div>
+                
+                <div class="defect-sim-node" id="sim-node-jira">
+                  <div class="defect-sim-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="2" width="20" height="8" rx="2" ry="2"/>
+                      <rect x="2" y="14" width="20" height="8" rx="2" ry="2"/>
+                      <line x1="6" y1="6" x2="6.01" y2="6"/>
+                      <line x1="6" y1="18" x2="6.01" y2="18"/>
+                    </svg>
+                  </div>
+                  <span>Jira Server</span>
+                </div>
+
+                <div class="defect-sim-node" id="sim-node-developer">
+                  <div class="defect-sim-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="16 18 22 12 16 6"/>
+                      <polyline points="8 6 2 12 8 18"/>
+                    </svg>
+                  </div>
+                  <span>Developer</span>
+                </div>
+
+                <div class="defect-sim-line"></div>
+                <div class="defect-sim-packet" id="sim-packet"></div>
+              </div>
+              <div class="defect-sim-status" id="sim-status">Status: Ready to start simulation...</div>
+            </div>
+
+            <div class="defect-sim-console">
+              <div class="defect-sim-console-header">
+                <span>❯_ DEFECT CONSOLE</span>
+                <div class="defect-sim-console-controls">
+                  <button class="defect-sim-btn start" id="sim-start-btn">Start Flow</button>
+                  <button class="defect-sim-btn reset" id="sim-reset-btn">Reset</button>
+                </div>
+              </div>
+              <div class="defect-sim-logs" id="sim-logs">
+                <div style="color: #64748b;">Waiting for simulation start...</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MINI QUIZ 2 -->
+          <div class="quiz-container">
+            <span class="quiz-badge">Mini Quiz 2</span>
+            <div class="quiz-question">If a developer claims a bug is fixed, but you test it and the problem is still there, what state should you move the bug to?</div>
+            <div class="quiz-options">
+              <div class="quiz-option" data-correct="false">
+                <span>A) Deferred</span>
+                <span class="quiz-option-status"></span>
+              </div>
+              <div class="quiz-option" data-correct="false">
+                <span>B) Closed</span>
+                <span class="quiz-option-status"></span>
+              </div>
+              <div class="quiz-option" data-correct="true">
+                <span>C) Reopened</span>
+                <span class="quiz-option-status"></span>
+              </div>
+            </div>
+            <div class="quiz-action-bar">
+              <button class="quiz-btn">Check Answer</button>
+              <div class="quiz-feedback"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 3: TEST DESIGN -->
+        <!-- 7. Severity vs Priority -->
+        <article class="doc-section reveal" id="severity-priority">
+          <span class="section-tag">Test Design</span>
+          <h1>Severity vs Priority</h1>
+          <p>These terms help teams decide which bugs to fix first based on technical impact and business urgency.</p>
+          
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Metric</th>
+                  <th>Definition</th>
+                  <th>Determined By</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Severity</strong></td>
+                  <td>The technical impact. How badly is the feature broken? (e.g. system crashes vs misaligned label).</td>
+                  <td>QA / Testing Team.</td>
+                </tr>
+                <tr>
+                  <td><strong>Priority</strong></td>
+                  <td>The scheduling urgency. How fast does the business need this fix?</td>
+                  <td>Product Manager / Client.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Interactive Quadrant Simulator</h3>
+          <p>Click on any matrix cell below to see real-world scenarios and understand the interaction between Severity and Priority.</p>
+
+          <!-- Matrix Simulator -->
+          <div class="matrix-simulator">
+            <div class="matrix-grid">
+              <div class="matrix-cell active" data-cell="hh">
+                <div class="matrix-cell-header">
+                  <span>High Severity + High Priority</span>
+                  <span class="matrix-badge hh">Blocker</span>
+                </div>
+                <div class="matrix-cell-body">Critical core failures. Blockers. Need fixing immediately.</div>
+              </div>
+              <div class="matrix-cell" data-cell="hl">
+                <div class="matrix-cell-header">
+                  <span>High Severity + Low Priority</span>
+                  <span class="matrix-badge hl">Technical Debt</span>
+                </div>
+                <div class="matrix-cell-body">Severe failure but rarely triggered. Obscure edge cases.</div>
+              </div>
+              <div class="matrix-cell" data-cell="lh">
+                <div class="matrix-cell-header">
+                  <span>Low Severity + High Priority</span>
+                  <span class="matrix-badge lh">Hotfix</span>
+                </div>
+                <div class="matrix-cell-body">Cosmetic defects on critical pages. Logo typos.</div>
+              </div>
+              <div class="matrix-cell" data-cell="ll">
+                <div class="matrix-cell-header">
+                  <span>Low Severity + Low Priority</span>
+                  <span class="matrix-badge ll">Backlog</span>
+                </div>
+                <div class="matrix-cell-body">Minor spacing issue or secondary page alignment.</div>
+              </div>
+            </div>
+
+            <div class="matrix-info-panel">
+              <h4 id="matrix-title" style="color: var(--accent-color);">High Severity + High Priority</h4>
+              <p id="matrix-desc" style="font-size: 0.95rem; margin-top: 0.5rem; color: var(--text-secondary);"></p>
+              <p style="font-size: 0.9rem;"><strong>Determined by:</strong> <span id="matrix-determined"></span></p>
+              <div style="margin-top: 1rem;">
+                <strong>Real-World Examples:</strong>
+                <ul id="matrix-examples" style="margin-left: 1.5rem; margin-top: 0.5rem; font-size: 0.9rem;">
+                  <!-- Dynamic JS content -->
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Test Case Writing -->
+        <article class="doc-section reveal" id="test-case-writing">
+          <span class="section-tag">Test Design</span>
+          <h1>Test Case Writing</h1>
+          <p>A test case is like a cooking recipe. It lists the ingredients (Preconditions), the steps (Instructions), and what the dish should taste like (Expected Result).</p>
+
+          <div class="callout callout-info">
+            <div class="callout-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            </div>
+            <div class="callout-content">
+              <div class="callout-title">Must-Know Test Case Fields</div>
+              <p class="callout-text"><strong>Test Case ID, Test Scenario, Preconditions, Steps, Test Data, Expected Result, Actual Result, Status.</strong></p>
+            </div>
+          </div>
+
+          <h3>Example: Valid User Login</h3>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Field Name</th>
+                  <th>Value / Description</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Test Case ID</strong></td>
+                  <td>TC_LOGIN_001</td>
+                </tr>
+                <tr>
+                  <td><strong>Test Scenario</strong></td>
+                  <td>Verify user is redirected to dashboard when entering valid credentials.</td>
+                </tr>
+                <tr>
+                  <td><strong>Preconditions</strong></td>
+                  <td>User has an active registered account. App is loaded on the login page.</td>
+                </tr>
+                <tr>
+                  <td><strong>Steps to Execute</strong></td>
+                  <td>1. Enter valid username: <code>admin@test.com</code><br>2. Enter valid password: <code>SecurePass123</code><br>3. Click the "Login" button.</td>
+                </tr>
+                <tr>
+                  <td><strong>Test Data</strong></td>
+                  <td>Username: <code>admin@test.com</code>, Password: <code>SecurePass123</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Expected Result</strong></td>
+                  <td>Login success, token generated, user seamlessly redirected to the main dashboard.</td>
+                </tr>
+                <tr>
+                  <td><strong>Actual Result</strong></td>
+                  <td>As expected. User redirected to dashboard.</td>
+                </tr>
+                <tr>
+                  <td><strong>Status</strong></td>
+                  <td><span style="color: var(--success); font-weight: 600;">PASS</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- 9. Test Scenario vs Test Case -->
+        <article class="doc-section reveal" id="scenario-vs-case">
+          <span class="section-tag">Test Design</span>
+          <h1>Test Scenario vs Test Case</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>A <strong>Test Scenario</strong> is a high-level classification of what is to be tested. A <strong>Test Case</strong> is a detailed set of instructions on how to test it.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>Baking Cookies:</strong><br>
+              - <strong>Test Scenario (High Level):</strong> "Test the chocolate chip cookie baking process."<br>
+              - <strong>Test Cases (Detailed Details):</strong><br>
+                1. "Bake for exactly 12 minutes at 350°F, check if golden."<br>
+                2. "Bake using gluten-free flour, check if cookie holds form."</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10. Bug Report Format -->
+        <article class="doc-section reveal" id="bug-report">
+          <span class="section-tag">Test Design</span>
+          <h1>Bug Report Format</h1>
+          <p>When something fails, you write a bug card so developers can recreate and fix it. A bug card needs:</p>
+          
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Bug ID & Title</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Unique ticket name. E.g. BUG-101: [Checkout] System crashes when clicking Pay.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Steps to Reproduce</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Step-by-step path: "1. Go to page, 2. Add apple to cart, 3. Click pay."</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Actual vs Expected</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Expected: Page shows success. Actual: Page shows a giant red error message.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Attachments</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Screenshots or a short video showing the crash happening.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11. Black Box Testing Techniques -->
+        <article class="doc-section reveal" id="blackbox-techniques">
+          <span class="section-tag">Test Design</span>
+          <h1>Black Box Testing Techniques</h1>
+          <p>Clever techniques to choose the best inputs for testing without testing millions of combinations.</p>
+          
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Equivalence Partitioning (EP)</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Grouping values. If a field accepts age 13-19, you group inputs: Underage (e.g. 5), Teenager (e.g. 15), Overage (e.g. 40). Test only one from each group.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Boundary Value Analysis (BVA)</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Border checks. Bugs love to hide on edges. For accepting age 18-60, you test exactly 17, 18, 60, 61.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Decision Table Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Truth tables. Using a yes/no matrix to map complex combinations of login options (e.g. active account, matching password, locked account).</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">State Transition Testing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> State changes. Checking if an ATM locks your debit card *only* after entering the wrong PIN 3 times.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Error Guessing</h4>
+              <p class="card-desc"><strong>👦 Simple:</strong> Gut feeling. Relying on experience to say: "Developers usually forget to block special symbols here, let's test emojis!"</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12. White Box vs Black Box vs Grey Box -->
+        <article class="doc-section reveal" id="testing-approaches">
+          <span class="section-tag">Test Design</span>
+          <h1>Testing Approaches</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p><strong>Black Box:</strong> Testing functionality from the user interface (no code knowledge).<br>
+              <strong>White Box:</strong> Testing loops, paths, and internal structures (code knowledge required).<br>
+              <strong>Grey Box:</strong> Mixed approach, verifying databases or files while checking UI layouts.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>Inspecting a Toy Car:</strong><br>
+              - <strong>Black Box:</strong> Pushing the toy car to see if it rolls smoothly. (You don't care how it is built inside).<br>
+              - <strong>White Box:</strong> Taking a screwdriver, opening the car, and checking the copper wiring and gears inside.<br>
+              - <strong>Grey Box:</strong> Testing the car on a ramp, but looking at a digital voltmeter connected to the wheels to monitor battery depletion.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 4: AGILE FRAMEWORK -->
+        <!-- 13 & 14. Agile Testing Basics & Important Terms -->
+        <article class="doc-section reveal" id="agile-basics">
+          <span class="section-tag">Agile Testing</span>
+          <h1>Agile Testing Basics</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>Agile is an iterative software model emphasizing collaboration, short delivery sprints, and continuous feedback integration.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>A school group poster project:</strong> Instead of hiding for 6 months to paint a massive wall, you draw one small segment, show it to your art teacher for feedback, adjust the colors, and paint the next section. Sprints are just 2-week deadlines to showcase progress.</p>
+            </div>
+          </div>
+
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Daily Standup</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> A 15-minute morning sync where team members answer: What did I do? What will I do? What is blocking me?</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Retrospective</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Meeting at the end of the sprint to talk about what went well, what was bad, and how we can improve.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="doc-section reveal" id="agile-terms">
+          <span class="section-tag">Agile Testing</span>
+          <h1>Important Agile Terms</h1>
+          <p>Key terms used by product and QA teams to quantify and coordinate features.</p>
+          
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Epic</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> A giant task (e.g. "Create E-Commerce Shop"). Too big to finish in 2 weeks, so we split it into User Stories.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">User Stories</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Small requirements from user's view: "As a student, I want to add shoes to my cart so I can purchase them."</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Story Points & Velocity</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Points represent difficulty. Velocity is the count of points the team successfully finishes inside a single sprint.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Definition of Done (DoD)</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> The absolute checklist (e.g. code reviewed, tested on Safari, merged) confirming a feature is finished.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 5: TECHNICAL QA -->
+        <!-- 15. API Testing Basics -->
+        <article class="doc-section reveal" id="api-testing">
+          <span class="section-tag">Technical QA</span>
+          <h1>API Testing Basics</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>An API (Application Programming Interface) allows two separate computer programs to share data and talk to each other without graphical interfaces.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>The Restaurant Waiter:</strong><br>
+              1. You sit at a table (Client) and look at the menu.<br>
+              2. You tell the waiter (API Request) what you want to eat.<br>
+              3. The waiter walks to the kitchen (Server) to get the plate.<br>
+              4. The waiter returns and gives you the hot food (API Response). You didn't see the kitchen, you just used the waiter!</p>
+            </div>
+          </div>
+
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">HTTP Methods</h4>
+              <p class="card-desc">
+                <strong>GET:</strong> Read / retrieve data.<br>
+                <strong>POST:</strong> Create new data.<br>
+                <strong>PUT:</strong> Update existing data.<br>
+                <strong>DELETE:</strong> Remove data.
+              </p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Response Status Codes</h4>
+              <p class="card-desc">
+                <strong>200s:</strong> Success (e.g., 200 OK)<br>
+                <strong>300s:</strong> Redirects<br>
+                <strong>400s:</strong> Client Error (e.g., 404 Not Found)<br>
+                <strong>500s:</strong> Server Error (e.g., 500 Server Down)
+              </p>
+            </div>
+          </div>
+
+          <h3>JSON Payload Example</h3>
+          <div class="code-container">
+            <div class="code-header">
+              <span>user_payload.json</span>
+              <button class="copy-btn"><span class="copy-text">Copy</span></button>
+            </div>
+            <pre><code>{
+  "user_id": 401,
+  "name": "Jane Doe",
+  "role": "QA Specialist",
+  "skills": ["API Testing", "Postman", "SQL"]
+}</code></pre>
+          </div>
+        </article>
+
+        <!-- 16. Database Testing Basics -->
+        <article class="doc-section reveal" id="db-testing">
+          <span class="section-tag">Technical QA</span>
+          <h1>Database Testing Basics</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>Database testing checks data storage structure, data integrity, and runs SQL queries to confirm front-end mutations write correctly to the backend database tables.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>A School Locker Cabinet:</strong> The database is a massive locker system. If a student registers (UI action), you must walk to the locker cabinet, pull the folders, and verify their new file folder has been placed inside drawer #1 (SQL database validation).</p>
+            </div>
+          </div>
+
+          <h3>Interactive SQL Sandbox</h3>
+          <p>Click on the query buttons below to simulate running SQL queries in a terminal and see the results in real-time.</p>
+
+          <!-- SQL Sandbox -->
+          <div class="sql-simulator">
+            <div class="sql-title">
+              <span>SQL TERMINAL SIMULATOR</span>
+              <span style="color: #00ffcc;">● Online</span>
+            </div>
+            
+            <div class="sql-query-choices">
+              <button class="sql-chip active" data-query="select_all">SELECT * FROM users;</button>
+              <button class="sql-chip" data-query="select_filter">SELECT id, name, role FROM users WHERE role = 'Tester';</button>
+              <button class="sql-chip" data-query="insert_user">INSERT INTO users (name, email, role, status) VALUES ('Ethan Hunt', 'ethan@example.com', 'QA Lead', 'Active');</button>
+              <button class="sql-chip" data-query="update_user">UPDATE users SET status = 'Active' WHERE name = 'Charlie Brown';</button>
+              <button class="sql-chip" data-query="delete_user">DELETE FROM users WHERE id = 3;</button>
+            </div>
+
+            <div class="sql-editor">
+              <textarea id="sql-command" style="flex: 1; min-width: 150px; background: transparent; border: none; color: #fff; font-family: inherit; font-size: 0.9rem; outline: none; resize: none; height: 40px;" readonly>SELECT * FROM users;</textarea>
+              <button class="sql-run-btn" id="sql-execute-btn">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                Run Query
+              </button>
+            </div>
+
+            <div class="sql-result" id="sql-output">
+              <table class="sql-result-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>NAME</th>
+                    <th>EMAIL</th>
+                    <th>ROLE</th>
+                    <th>STATUS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Alice Smith</td>
+                    <td>alice@example.com</td>
+                    <td>Admin</td>
+                    <td>Active</td>
+                  </tr>
+                  <tr>
+                    <td>2</td>
+                    <td>Bob Johnson</td>
+                    <td>bob@example.com</td>
+                    <td>Tester</td>
+                    <td>Active</td>
+                  </tr>
+                  <tr>
+                    <td>3</td>
+                    <td>Charlie Brown</td>
+                    <td>charlie@example.com</td>
+                    <td>Developer</td>
+                    <td>Inactive</td>
+                  </tr>
+                  <tr>
+                    <td>4</td>
+                    <td>Diana Prince</td>
+                    <td>diana@example.com</td>
+                    <td>Tester</td>
+                    <td>Active</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+
+        <!-- 17. Browser & Compatibility Testing -->
+        <article class="doc-section reveal" id="browser-testing">
+          <span class="section-tag">Technical QA</span>
+          <h1>Browser & Compatibility Testing</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>Ensuring application interface rendering and dynamic scripts operate consistently across various web browsers, operating systems, and viewport screen dimensions.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>Writing a Letter on Different Papers:</strong> Imagine writing a message using a crayon. If you write it on lined cardboard, graph paper, or a greasy window pane, does the letters still look legible? Compatibility testing is checking if Chrome, Firefox, and Safari render your webpage clearly.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 6: QA DOCUMENTS -->
+        <!-- 18. Important Testing Documents -->
+        <article class="doc-section reveal" id="qa-documents">
+          <span class="section-tag">QA Documentation</span>
+          <h1>Important Testing Documents</h1>
+          <p>Manual testing relies on documentation to track steps and coordinate status.</p>
+          
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Test Strategy</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> The playbook. General policies written by the coach (QA Lead) defining the rules of the entire sport season.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Test Plan</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> The match plan. Document detailing dates, test scopes, tools, and who will do what tasks for this specific game.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Test Cases</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Individual steps: "Kick ball, check if goalie catches it." Includes expected and actual outcomes.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Test Summary</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Scorecard. Final breakdown of tests run, bugs found, and overall grade at the end of the sprint.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 19. Requirement Traceability Matrix (RTM) -->
+        <article class="doc-section reveal" id="rtm">
+          <span class="section-tag">QA Documentation</span>
+          <h1>Requirement Traceability Matrix (RTM)</h1>
+          
+          <div class="analogy-card">
+            <div class="analogy-tabs">
+              <button class="analogy-tab-btn active" data-tab="tech">🔬 Technical QA Definition</button>
+              <button class="analogy-tab-btn" data-tab="simple">🎒 8th-Grade Analogy</button>
+            </div>
+            <div class="analogy-content active" data-content="tech">
+              <p>RTM is a matrix grid linking business requirements to corresponding test cases and identified bug tickets to guarantee 100% test coverage.</p>
+            </div>
+            <div class="analogy-content" data-content="simple">
+              <p><strong>A School Exam Study Checklist:</strong><br>
+              Imagine your teacher gives you 5 topics for the final test. The RTM is a table matching: **Topic ➔ Textbook Page ➔ Homework Question ➔ Grade**. It guarantees you don't miss studying a single topic before the test day!</p>
+            </div>
+          </div>
+
+          <h3>Visualizing an RTM Grid</h3>
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Req ID</th>
+                  <th>Requirement Description</th>
+                  <th>Linked Test Cases</th>
+                  <th>Current Status</th>
+                  <th>Linked Defect ID</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>REQ-101</strong></td>
+                  <td>User registration via email validation.</td>
+                  <td>TC_REG_001, TC_REG_002</td>
+                  <td><span style="color: var(--success); font-weight:600;">PASSED</span></td>
+                  <td>None</td>
+                </tr>
+                <tr>
+                  <td><strong>REQ-102</strong></td>
+                  <td>User password must contain at least 1 number.</td>
+                  <td>TC_REG_003, TC_REG_004</td>
+                  <td><span style="color: var(--danger); font-weight:600;">FAILED</span></td>
+                  <td>BUG-208</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- 20. Entry Criteria & Exit Criteria -->
+        <article class="doc-section reveal" id="entry-exit">
+          <span class="section-tag">QA Documentation</span>
+          <h1>Entry Criteria & Exit Criteria</h1>
+          
+          <div class="card-grid">
+            <div class="card" style="border-left: 4px solid var(--accent-color);">
+              <h4 class="card-title">Entry Criteria</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Rules to start. You cannot start painting a wall until you have the paint, brush, and permission from your parents.</p>
+            </div>
+            <div class="card" style="border-left: 4px solid var(--success);">
+              <h4 class="card-title">Exit Criteria</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Rules to stop. You cannot stop painting until the whole wall is colored, the brush is washed, and the paint is dry.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 21. Important Metrics -->
+        <article class="doc-section reveal" id="testing-metrics">
+          <span class="section-tag">QA Documentation</span>
+          <h1>Important Metrics</h1>
+          
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Test Coverage</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Did we test everything? If the teacher asks 10 questions on the test, and you studied 8, your coverage is 80%.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Defect Density</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Bug frequency. If you build a Lego tower and find 5 cracked blocks in a 100-block tower, the density is 5%.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Pass Percentage</h4>
+              <p class="card-desc">👦 <strong>Simple:</strong> Your test score. If you run 10 test steps and 9 pass, your pass rate is 90%.</p>
+            </div>
+          </div>
+
+          <!-- MINI QUIZ 3 -->
+          <div class="quiz-container">
+            <span class="quiz-badge">Mini Quiz 3</span>
+            <div class="quiz-question">What document maps customer requirements to test cases and defects to ensure we tested everything?</div>
+            <div class="quiz-options">
+              <div class="quiz-option" data-correct="false">
+                <span>A) Test Strategy</span>
+                <span class="quiz-option-status"></span>
+              </div>
+              <div class="quiz-option" data-correct="true">
+                <span>B) RTM (Requirement Traceability Matrix)</span>
+                <span class="quiz-option-status"></span>
+              </div>
+              <div class="quiz-option" data-correct="false">
+                <span>C) Exit Criteria Document</span>
+                <span class="quiz-option-status"></span>
+              </div>
+            </div>
+            <div class="quiz-action-bar">
+              <button class="quiz-btn">Check Answer</button>
+              <div class="quiz-feedback"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODULE 7: CAREER & PRACTICAL -->
+        <!-- 22. Common Testing Tools -->
+        <article class="doc-section reveal" id="testing-tools">
+          <span class="section-tag">Practical QA</span>
+          <h1>Common Testing Tools</h1>
+          
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Popular Tools</th>
+                  <th>Primary Purpose (👦 Simple Analogy)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Bug Tracking</strong></td>
+                  <td>Jira, Bugzilla</td>
+                  <td>Like a virtual message board to post sticky notes of bugs.</td>
+                </tr>
+                <tr>
+                  <td><strong>Test Management</strong></td>
+                  <td>TestRail, Zephyr</td>
+                  <td>A digital binder to organize all your testing checklists.</td>
+                </tr>
+                <tr>
+                  <td><strong>API Testing</strong></td>
+                  <td>Postman</td>
+                  <td>The waiter simulator to send food requests directly to the kitchen.</td>
+                </tr>
+                <tr>
+                  <td><strong>Automation</strong></td>
+                  <td>Selenium, Playwright</td>
+                  <td>A robot that plays the game for you using mouse clicks.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <!-- 23. Must Know Real-Time Testing Scenarios -->
+        <article class="doc-section reveal" id="realtime-scenarios">
+          <span class="section-tag">Practical QA</span>
+          <h1>Must-Know Real-Time Testing Scenarios</h1>
+          <p>Expand the panels below to view structural scenarios commonly validated during practical testing cycles.</p>
+
+          <div class="accordion">
+            <button class="accordion-header">
+              <span class="accordion-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M13.8 12H3"/></svg>
+                1. Login Page Scenarios
+              </span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-content">
+              <ul style="margin-left: 1.5rem;">
+                <li>Verify error response when clicking Submit with empty username and password fields.</li>
+                <li>Verify password masking (password shown as bullet points or asterisks).</li>
+                <li>Verify error message when logging in with invalid or non-existent password credentials.</li>
+                <li>Verify the "Forgot Password" flow redirects users to the password reset instructions page.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion">
+            <button class="accordion-header">
+              <span class="accordion-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+                2. Signup Form Scenarios
+              </span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-content">
+              <ul style="margin-left: 1.5rem;">
+                <li>Verify that mandatory fields (indicated by red asterisks) block submission when left blank.</li>
+                <li>Verify email address validation (must block inputs missing <code>@</code> or top-level domain).</li>
+                <li>Verify that mobile number input validation accepts only numbers and checks length limits (e.g. 10 digits).</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion">
+            <button class="accordion-header">
+              <span class="accordion-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                3. E-Commerce Checkout Scenarios
+              </span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-content">
+              <ul style="margin-left: 1.5rem;">
+                <li>Verify that items added to the cart persist when logging out and logging back in.</li>
+                <li>Verify the payment gateway flow under success (approved) and failure (declined, insufficient funds) scenarios.</li>
+                <li>Verify order cancellation triggers inventory updates and initiates the correct refund flow.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 24. Important Interview Questions -->
+        <article class="doc-section reveal" id="interview-prep">
+          <span class="section-tag">Practical QA</span>
+          <h1>Important Interview Questions</h1>
+          <p>Prepare for manual testing and QA roles by reviewing these fundamental interview questions and answers.</p>
+
+          <div class="accordion">
+            <button class="accordion-header">
+              <span class="accordion-title">Q1. What is the difference between Smoke Testing and Sanity Testing?</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-content">
+              <p><strong>Smoke Testing:</strong> Executed on initial builds to verify if basic critical features work. It is wide and shallow (e.g. testing app launch, login, main page load).</p>
+              <p><strong>Sanity Testing:</strong> Executed on relatively stable builds with recent minor code updates. It is narrow and deep (e.g. testing only a specific component fix).</p>
+            </div>
+          </div>
+
+          <div class="accordion">
+            <button class="accordion-header">
+              <span class="accordion-title">Q2. What is the difference between Severity and Priority?</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-content">
+              <p><strong>Severity:</strong> Describes the technical impact of a bug on the application's functionality. Determined by the testing team.</p>
+              <p><strong>Priority:</strong> Describes the urgency of fixing the bug based on business and market needs. Determined by the Product Owner.</p>
+            </div>
+          </div>
+
+          <div class="accordion">
+            <button class="accordion-header">
+              <span class="accordion-title">Q3. What is Regression Testing?</span>
+              <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-content">
+              <p>Regression Testing is verifying that new code changes or bug fixes have not accidentally introduced errors into previously working features.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 25. Skills Every Manual Tester Must Have -->
+        <article class="doc-section reveal" id="tester-skills">
+          <span class="section-tag">Practical QA</span>
+          <h1>Skills Every Manual Tester Must Have</h1>
+          
+          <div class="card-grid">
+            <div class="card">
+              <h4 class="card-title">Analytical Thinking</h4>
+              <p class="card-desc">Breaking down requirements. Like reading game rules and guessing where players might cheat.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Attention to Detail</h4>
+              <p class="card-desc">Spotting small issues. Noticing if a character's shoe color changes when they jump.</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">Bug-finding Mindset</h4>
+              <p class="card-desc">Curious and creative. Wondering: "What happens if I click these two buttons at the exact same time?"</p>
+            </div>
+            <div class="card">
+              <h4 class="card-title">SQL & API Basics</h4>
+              <p class="card-desc">Technical skills. Querying lockers (databases) and messaging waiters (APIs) to check values.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 26. Career Growth Path -->
+        <article class="doc-section reveal" id="career-path">
+          <span class="section-tag">Practical QA</span>
+          <h1>Career Growth Path</h1>
+          <p>Manual testing builds a solid foundation in software quality, opening pathways into technical leadership, engineering, and product management roles.</p>
+          
+          <div class="path-timeline">
+            <div class="path-node">
+              <div class="path-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              </div>
+              <div class="path-num">Step 1</div>
+              <div class="path-title">Manual Tester</div>
+              <div class="path-desc">Executing test cases, reporting bugs, and mapping requirements.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div class="path-num">Step 2</div>
+              <div class="path-title">QA Engineer</div>
+              <div class="path-desc">Writing test plans, conducting API & database validations, and design.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <div class="path-num">Step 3</div>
+              <div class="path-title">Senior QA</div>
+              <div class="path-desc">Leading QA projects, reviewing team test suites, and managing environments.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <div class="path-num">Step 4</div>
+              <div class="path-title">Automation Tester</div>
+              <div class="path-desc">Writing automated test code in Selenium/Playwright and building CI/CD.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 14v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div class="path-num">Step 5</div>
+              <div class="path-title">QA Lead / Manager</div>
+              <div class="path-desc">Managing hiring, selecting testing tools, and setting team policies.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 27. Recommended Learning Order -->
+        <article class="doc-section reveal" id="learning-order">
+          <span class="section-tag">Practical QA</span>
+          <h1>Learning Pathway</h1>
+          <p>For individuals starting out in Quality Assurance, this structured learning pathway helps build core competencies step by step.</p>
+          
+          <div class="path-timeline">
+            <div class="path-node">
+              <div class="path-icon"><span style="font-weight: 700; font-size: 1.1rem;">01</span></div>
+              <div class="path-title">Testing Basics</div>
+              <div class="path-desc">What is testing, why it is important, and core terminology.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon"><span style="font-weight: 700; font-size: 1.1rem;">02</span></div>
+              <div class="path-title">SDLC & STLC</div>
+              <div class="path-desc">Understand lifecycles, Agile scrum methods, and release plans.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon"><span style="font-weight: 700; font-size: 1.1rem;">03</span></div>
+              <div class="path-title">Test Cases & Bugs</div>
+              <div class="path-desc">Master test case design, BVA/EP techniques, and logging bugs.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon"><span style="font-weight: 700; font-size: 1.1rem;">04</span></div>
+              <div class="path-title">SQL & API Basics</div>
+              <div class="path-desc">Learn CRUD SQL queries and execute API verifications in Postman.</div>
+            </div>
+            <div class="path-node">
+              <div class="path-icon"><span style="font-weight: 700; font-size: 1.1rem;">05</span></div>
+              <div class="path-title">Jira & Automation</div>
+              <div class="path-desc">Track sprints in Jira, and explore basic browser scripting.</div>
+            </div>
+          </div>
+        </article>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <span>&copy; 2026 Testing Doctor By Sanju. All rights reserved.</span>
+        <span>Designed and created by Sanju Antony</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
